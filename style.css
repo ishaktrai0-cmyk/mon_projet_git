@@ -1,0 +1,36 @@
+body {
+margin :0;
+font-family:arial;
+background:#0f172a;
+color:white;
+}
+header {
+display:flex;
+justify-content: space-between;
+padding: 15px;
+background:#020617;
+}
+nav a {
+color:white;
+margin: 10px;
+text-decoration: none;
+}
+.hero {
+text-align: center;
+padding: 60px;
+background: linear-gradient(to right,#3b82f6,#06b6d4);
+}
+cards {
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 40px ;
+}
+card {
+background : ##1e293b ;
+padding:20px ;
+border-radus: 10px ;
+transition:0.3s;
+}
+.card:hover {
+transforme: scale(1.1);
